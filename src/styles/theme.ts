@@ -1,0 +1,4 @@
+import { MD3LightTheme } from 'react-native-paper';
+import { StyleSheet } from 'react-native';
+export const theme={...MD3LightTheme,roundness:4,colors:{...MD3LightTheme.colors,primary:'#B92636',secondary:'#315A8C',background:'#F2F5FA',surface:'#FFFFFF',onSurface:'#18283E'}};
+export const styles=StyleSheet.create({screen:{flex:1,backgroundColor:'#F2F5FA'},content:{padding:18,gap:14,width:'100%',maxWidth:620,alignSelf:'center'},header:{backgroundColor:'#B92636',padding:20,borderRadius:22},brand:{color:'#FFF',fontWeight:'900',letterSpacing:2},white:{color:'#FFF'},card:{backgroundColor:'#FFF',borderRadius:20},row:{flexDirection:'row',alignItems:'center',gap:10,flexWrap:'wrap'},muted:{color:'#53647A'},image:{width:180,height:180,alignSelf:'center'},center:{alignItems:'center',justifyContent:'center'},actions:{flexDirection:'row',flexWrap:'wrap',gap:10},notice:{backgroundColor:'#FFF2C7',padding:14,borderRadius:14},section:{fontWeight:'800',color:'#18283E'}});
